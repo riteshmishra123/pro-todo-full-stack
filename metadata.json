@@ -1,0 +1,5 @@
+{
+  "name": "Pro-Todo Full Stack",
+  "description": "A production-ready full-stack TODO application with JWT authentication, layered architecture, and MongoDB persistence.",
+  "requestFramePermissions": []
+}
